@@ -14,7 +14,7 @@ def contato():
 
 @app.route('/usuario')
 def usuario():
- usuario = {'Nome:' 'JV', 'email', 'joaoseumia@gmail.com'}
+ usuario = {'Nome:' 'RI', 'email', 'brenoza@gmail.com'}
  return render_template('index.html', title='página inicial', usuario=usuario)
 
  if __name__ == '__main__':
